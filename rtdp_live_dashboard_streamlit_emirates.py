@@ -22,8 +22,8 @@ import html as html_module
 st.set_page_config(page_title="RTDP Enhancements Dashboard — Emirates", layout="wide")
 
 DOC_PATH = r"RTDP new initiatives.docx"
-LOGO_DIR = r"RTDP priority"
-RELEASE_NOTE_FILE = os.path.join(LOGO_DIR, "Release dates.docx")  # note file in same folder
+LOGO_DIR = r"logo.JPG"
+RELEASE_NOTE_FILE = r"Release dates.docx"
 
 # Optional secrets helper (no broad exceptions)
 def _get_secret(name: str, default: Optional[str]) -> Optional[str]:
