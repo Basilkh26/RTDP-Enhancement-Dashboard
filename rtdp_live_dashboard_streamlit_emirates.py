@@ -21,8 +21,8 @@ import html as html_module
 # -----------------------------
 st.set_page_config(page_title="RTDP Enhancements Dashboard — Emirates", layout="wide")
 
-DOC_PATH = r"C:\Users\S435603\OneDrive - Emirates Group\Desktop\RTDP priority\RTDP new initiatives.docx"
-LOGO_DIR = r"C:\Users\S435603\OneDrive - Emirates Group\Desktop\RTDP priority"
+DOC_PATH = r"RTDP new initiatives.docx"
+LOGO_DIR = r"RTDP priority"
 RELEASE_NOTE_FILE = os.path.join(LOGO_DIR, "Release dates.docx")  # note file in same folder
 
 # Optional secrets helper (no broad exceptions)
